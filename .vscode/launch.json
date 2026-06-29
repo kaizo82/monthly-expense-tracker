@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "src.main.java.Main",
+      "projectName": "java project_801b21d8"
+    },
+    {
+      "type": "java",
+      "name": "Run JavaFX",
+      "request": "launch",
+      "mainClass": "Main",
+      "vmArgs": "--module-path \"lib\" --add-modules javafx.controls,javafx.fxml -Dprism.order=sw"
+    }
+  ]
+}
