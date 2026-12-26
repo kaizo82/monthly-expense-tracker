@@ -98,18 +98,6 @@ Through this project I learned:
 * Modular software design
 
 ---
-## API Demo
-
-## API Demo
-
-### 1. Retrieve users
-![Retrieve users](<Screenshot 2026-12-26 203529.png>)
-
-### 2. Create a sample user
-![Create user](<Screenshot 2026-12-26 203942.png>)
-
-### 3. Bug with assigned user
-![Bug assignment](<Screenshot 2026-12-26 204235.png>)
 
 ## Author
 
